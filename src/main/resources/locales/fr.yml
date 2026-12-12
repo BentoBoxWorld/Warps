@@ -7,17 +7,17 @@ warps:
   deactivate: <red>Ancienne pancarte de warp désactivée !</red>
   error:
     does-not-exist: <red>Oh ! Cette téléportation n'existe plus !</red>
-    no-permission: <red>Vous n'avez pas le droit de faire cela !</red>
-    no-remove: <red>Vous ne pouvez pas enlever cette pancarte !</red>
+    no-permission: <red>Tu n'as pas le droit de faire cela !</red>
+    no-remove: <red>Tu ne peux pas enlever cette pancarte !</red>
     no-warps-yet: <red>Il n'y a pas encore de téléportation disponible</red>
-    not-enough-level: <red>Le niveau de votre île n'est pas assez élevé !</red>
-    not-on-island: <red>Vous devez être sur votre île pour faire cela !</red>
+    not-enough-level: <red>Le niveau de ton île n'est pas assez élevé !</red>
+    not-on-island: <red>Tu dois être sur ton île pour faire cela !</red>
     not-safe: <red>Cette téléportation n'est pas sûre !</red>
-    your-level-is: <red>Le niveau de votre île n'est que [level] et doit être supérieur à [required]. Exécutez la commande level.</red>
-    not-correct-rank: <red>Vous n'avez pas le grade adéquat pour poser une chaîne !</red>
+    your-level-is: <red>Le niveau de ton île n'est que [level] et doit être supérieur à [required]. Exécutez la commande level.</red>
+    not-correct-rank: <red>Tu n'as pas le grade adéquat pour poser une chaîne !</red>
   help:
     description: Ouvre le menu des Warps
-  player-warped: <dark_green>[name] s'est rendu à votre pancarte de téléportation [gamemode] !</dark_green>
+  player-warped: <dark_green>[name] s'est rendu à ta pancarte de téléportation [gamemode] !</dark_green>
   sign-removed: <red>Panneau de téléportation enlevé !</red>
   success: <green>Succès !</green>
   warpTip: <gold>Placer une pancarte de téléportation avec [text] sur le dessus</gold>
@@ -47,12 +47,12 @@ warps:
 togglewarp:
   help:
     description: basculer le signe de distorsion
-  enabled: <green>Votre chaîne est maintenant visible !</green>
-  disabled: <red>Votre chaîne est maintenant cachée !</red>
+  enabled: <green>Ta chaîne est maintenant visible !</green>
+  disabled: <red>Ta chaîne est maintenant cachée !</red>
   error:
-    no-permission: <red>Vous n'avez pas la permission de faire ça !</red>
-    generic: <red>Une erreur s'est produite lors du basculement de votre chaîne.</red>
-    no-warp: <red>Vous n'avez pas de chaîne à activer !</red>
+    no-permission: <red>Tu n'as pas la permission de faire ça !</red>
+    generic: <red>Une erreur s'est produite lors du basculement de ta chaîne.</red>
+    no-warp: <red>Tu n'as pas de chaîne à activer !</red>
 protection:
   flags:
     PLACE_WARP:
